@@ -15,7 +15,7 @@
 - [my-app-2](https://github.com/amy-chiou-hub/my-app-2)
 
 ## 作業4 合併3個API以及 GitHub 到 
-- [Hw-4]()
+- [Hw-4](https://github.com/amy-chiou-hub/HW-4)
 
 ## 小組專題
-- [專題](https://github.com/become-master-of-traveling/GOGOTRAVEL/tree/main)
+- [專題]([https://github.com/become-master-of-traveling/GOGOTRAVEL/tree/main](https://github.com/become-master-of-traveling/title_page))
