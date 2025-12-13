@@ -18,4 +18,4 @@
 - [Hw-4](https://github.com/amy-chiou-hub/HW-4)
 
 ## 小組專題
-- [專題]([https://github.com/become-master-of-traveling/GOGOTRAVEL/tree/main](https://github.com/become-master-of-traveling/title_page))
+- [專題](https://github.com/become-master-of-traveling/title_page)
