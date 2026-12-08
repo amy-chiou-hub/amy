@@ -1,4 +1,4 @@
-/* ============================= */
+﻿/* ============================= */
 /* -------- General CSS -------- */
 /* ============================= */
 
@@ -473,7 +473,7 @@ body.mobile-nav-active #mobile-nav-toggle {
 
 @media (min-width: 992px) {
     .section-header p {
-        width: 70%;
+        width: 100%;
     }
 }
 
@@ -1142,3 +1142,4 @@ body.mobile-nav-active #mobile-nav-toggle {
 .footer .copyright p:last-child {
     margin: 0;
 }
+
