@@ -1573,3 +1573,137 @@ body.mobile-nav-active #mobile-nav-toggle {
 @media (max-width: 767.98px) {
     .language-switch-item { margin: 8px 15px; }
 }
+
+/* Four-language selector */
+#nav-menu-container .language-switch-item{display:none}.language-selector{min-width:112px;height:34px;padding:4px 25px 4px 10px;border:1px solid rgba(255,255,255,.72);border-radius:18px;background:transparent;color:#fff;font:inherit;font-size:13px;cursor:pointer}.language-selector option{color:#333;background:#fff}.header .social-nav .language-switch-item{display:inline-block;margin:0 0 0 14px;vertical-align:middle}#mobile-nav .language-switch-item{display:block;padding:10px 15px}#mobile-nav .language-selector{width:calc(100% - 8px);min-width:0;color:#fff}@media(max-width:768px){.header .social-nav .language-switch-item{display:none}}@media(min-width:769px) and (max-width:991px){#nav-menu-container .language-switch-item{display:block}}
+
+
+/* Strengths accordion */
+.services .section-header p {
+    max-width: 900px;
+    margin: 0 0 8px;
+    text-align: left;
+    line-height: 1.8;
+}
+.services .strengths-grid > [class*="col-"] {
+    display: flex;
+    margin-bottom: 18px;
+}
+.services .strength-card {
+    width: 100%;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #e9e2dc;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(60, 45, 35, .05);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+.services .strength-card:hover,
+.services .strength-card.is-open {
+    border-color: #c7b5a7;
+    box-shadow: 0 6px 18px rgba(60, 45, 35, .09);
+}
+.services .strength-toggle {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 78px;
+    padding: 18px 22px;
+    border: 0;
+    background: transparent;
+    color: #594f49;
+    text-align: left;
+    cursor: pointer;
+}
+.services .strength-toggle:focus-visible {
+    outline: 2px solid #AF9483;
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+.services .strength-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    margin-right: 14px;
+    color: #AF9483;
+    font-size: 22px;
+}
+.services .strength-title {
+    flex: 1;
+    font-size: 18px;
+    font-weight: 700;
+}
+.services .strength-chevron {
+    margin-left: 12px;
+    color: #9a887a;
+    font-size: 13px;
+    transition: transform .2s ease;
+}
+.services .strength-card.is-open .strength-chevron {
+    transform: rotate(180deg);
+}
+.services .strength-detail {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 24px 0 74px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.75;
+    opacity: 0;
+    transition: max-height .25s ease, opacity .2s ease, padding .2s ease;
+}
+.services .strength-card.is-open .strength-detail {
+    max-height: 180px;
+    padding: 0 24px 20px 74px;
+    opacity: 1;
+}
+@media (max-width: 767.98px) {
+    .services .strength-toggle { min-height: 68px; padding: 16px; }
+    .services .strength-detail { padding-right: 18px; padding-left: 68px; font-size: 14px; }
+    .services .strength-card.is-open .strength-detail { padding: 0 18px 18px 68px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .services .strength-card,
+    .services .strength-chevron,
+    .services .strength-detail { transition: none; }
+}
+
+
+/* Keep the original left-aligned header and fit translated labels. */
+@media (min-width: 769px) {
+    html[lang="en"] .header .nav-menu > li > a,
+    html[lang="ja"] .header .nav-menu > li > a,
+    html[lang="es"] .header .nav-menu > li > a {
+        padding-right: 8px;
+        padding-left: 8px;
+        font-size: 15px;
+    }
+    .header .social-nav { white-space: nowrap; }
+}
+.header .social-nav .language-switch-item {
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+.language-selector {
+    min-width: 106px;
+    height: 34px;
+    padding: 4px 24px 4px 10px;
+    border: 1px solid rgba(255,255,255,.72);
+    border-radius: 18px;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+.language-selector option { color: #333; background: #fff; }
+#mobile-nav .language-switch-item { display: block; padding: 10px 15px; }
+#mobile-nav .language-selector { width: calc(100% - 8px); min-width: 0; color: #fff; }
+@media (max-width: 768px) {
+    .header .social-nav .language-switch-item { display: none; }
+    .counters .counter h4 { overflow-wrap: anywhere; line-height: 1.5; }
+}
+.about .about-education,
+.contact .contact-info p { overflow-wrap: anywhere; }
